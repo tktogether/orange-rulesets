@@ -14,7 +14,7 @@
 规则源新增：名称 `orange-rulesets`，URL 填模板 raw 链接，input_format 选 `ini`。
 
 ```
-https://raw.githubusercontent.com/tktogether/orange-rulesets/main/cfg/Custom_Orange.ini
+https://cdn.jsdelivr.net/gh/tktogether/orange-rulesets@main/cfg/Custom_Orange.ini
 ```
 
 更新规则源后，PUBG 分组与规则自动生成；走代理还是直连在 PUBG 分组里选。
