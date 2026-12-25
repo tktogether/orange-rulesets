@@ -6,17 +6,15 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| `cfg/Custom_Orange.ini` | 订阅转换模板，含 PUBG 分组与规则引用 |
-| `clash/pubg.yaml` | PUBG: BATTLEGROUNDS 域名与进程规则（classical） |
+| `cfg/Custom_Orange.ini` | 订阅转换模板，含测速分组与规则引用 |
+| `clash/speedtest.yaml` | 各类测速站域名规则（classical，来源 v2fly category-speedtest，国内测速点已剔除） |
 
 ## SubForge 订阅方式
 
-规则源新增：名称 `orange-rulesets`，URL 填模板 raw 链接，input_format 选 `ini`。
+规则源新增：名称 `orange-rulesets`，URL 填模板链接，input_format 选 `ini`。
 
 ```
 https://cdn.jsdelivr.net/gh/tktogether/orange-rulesets@main/cfg/Custom_Orange.ini
 ```
 
-更新规则源后，PUBG 分组与规则自动生成；走代理还是直连在 PUBG 分组里选。
-
-注意：`PROCESS-NAME` 只有本机客户端能匹配，旁路由看不到进程；对局服务器 UDP 流量直连 IP，不经域名，域名规则覆盖不到。
+更新规则源后，测速分组与规则自动生成；测节点时在测速分组里选中要测的节点，测速站流量即经该节点。
